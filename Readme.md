@@ -173,4 +173,28 @@ Retail and commercial banking institutions manage thousands of customer accounts
 * Use calibrated probability thresholds (rather than a single fixed 0.50 cutoff) to route accounts into tiered watchlists (e.g., Green < 0.30, Amber 0.30–0.60, Red > 0.60) aligned with collections capacity.
 
 
+## Analytics & Machine Learning Dashboard
+
+An interactive, multi-tab Business Intelligence and credit risk web application built to analyze account behavior, district profiles, RFM segments, standing orders, transactions, and credit/debit card activity across Czech banking data. It also features a machine learning **Loan Default Predictor** and a rolling-window **Early Warning System (EWS)** powered by `CatBoostClassifier`.
+
+#### Live App (Requires Login Credentials)
+
+Explore the live application here: [View Streamlit App](https://smart-credit-data-driven-risk-analytics-divyamraj.streamlit.app/)
+
+##### Login Credentials:
+
+**username:** `admin`
+
+**password:** `czechbank123`
+
+#### Key Dashboards & Features
+
+* **Account Overview & District Analysis:** Track account counts, statement frequency distributions, and regional/district patterns across the banking portfolio.
+* **RFM Segmentation & Loan Analysis:** Explore account value and recency/frequency/monetary segments alongside loan amounts, durations, monthly payments, and default rates.
+* **Standing Orders Analysis:** Monitor recurring payment obligations, standing order counts, and fixed outflow amounts per account.
+* **Transactions & Credit Cards Analysis:** Inspect transaction volumes, balance trends, cash outflows, and card adoption across accounts.
+* **Default Predictor (`CatBoostClassifier`):** Interactive 3-column parameter card to estimate account-level loan default probability (`predict_proba`) with threshold-based classification.
+* **EWS Default Warning System (`CatBoostClassifier`):** Interactive 3-column rolling-window early warning scorer tracking recent balance drops, minimum balances, transaction amounts, and withdrawal ratios to flag emerging default risk.
+
+
 
